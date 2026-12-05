@@ -1,0 +1,15 @@
+# CareKart Pharmacy demo
+
+Static demo store (HTML only, no build step). The payment gateway is simulated.
+
+## Publish on GitHub Pages
+1. Create a new repository on GitHub (for example `carekart-demo`).
+2. Upload everything in this folder (`index.html` and the `images` folder) to the repository root.
+3. Go to Settings > Pages. Under Build and deployment choose Deploy from a branch, branch `main`, folder `/ (root)`, then Save.
+4. After a minute the site is live at `https://<your-username>.github.io/carekart-demo/`.
+
+## Add images
+Add photos to `images/` using the file names listed in `images/README.txt`. Use photos you own or that have a licence for commercial use (for example Unsplash or Pexels).
+
+## Images
+The `images/` folder holds the product and banner photos. Replace a file (same name) to change a photo. Make sure you have the right to use each image on a public website.
